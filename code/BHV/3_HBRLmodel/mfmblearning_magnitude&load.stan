@@ -1,5 +1,5 @@
 // random design
-// N is supplied by the R data list, so the same model works for 52subs, 64subs, or other sample sizes.
+// N is supplied by the R data list
 data {
   int<lower=1> N; // number of subjects
   int<lower=1> nT[N]; // number of trials per participant
