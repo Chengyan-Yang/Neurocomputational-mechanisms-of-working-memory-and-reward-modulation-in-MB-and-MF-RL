@@ -1,4 +1,4 @@
-# Generic posterior summary helper. It is sample-size agnostic; 52subs/64subs
+# Generic posterior summary helper. It is sample-size agnostic; 52subs
 # are handled by whichever fitted object is loaded before calling this function.
 samplesSummary <- function(samples) {
   results <- c(mean=mean(samples),
